@@ -1,0 +1,81 @@
+# Python To-Do List Application - Requirements
+
+Python Version: 3.6+
+
+## Required Packages
+No external packages required!
+
+This application uses only Python Standard Library:
+- json (for data persistence)
+- os (for file operations)
+- datetime (for timestamps)
+- tkinter (included with Python for GUI version)
+
+## Installation
+
+### Option 1: Using pre-installed Python
+If you already have Python 3.6+, you're all set!
+
+### Option 2: Download Python
+Visit https://www.python.org/downloads/
+
+### Verify Installation
+```bash
+python --version
+```
+
+Should show: Python 3.6.0 or higher
+
+### For GUI version, verify Tkinter is installed:
+```bash
+python -m tkinter
+```
+
+If a small window appears, Tkinter is installed ✅
+
+### Linux users (if Tkinter not found):
+```bash
+sudo apt-get install python3-tk
+```
+
+---
+
+## Quick Test
+
+Run a test to ensure everything works:
+
+**CLI Version:**
+```bash
+python todo_app.py
+```
+
+**GUI Version:**
+```bash
+python todo_gui.py
+```
+
+If either runs without errors, you're ready to go! 🎉
+
+---
+
+## File Structure
+
+```
+c:\codsoft1\
+├── todo_app.py              # CLI version
+├── todo_gui.py              # GUI version (Tkinter)
+├── requirements.txt         # This file
+├── README.md               # Full documentation
+├── QUICKSTART.md           # Quick start guide
+└── tasks.json              # Auto-generated (your tasks)
+```
+
+---
+
+## No Installation Needed!
+
+Both applications work immediately after running them. All dependencies are included in Python's standard library.
+
+---
+
+**Happy coding! 🚀**

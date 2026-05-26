@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "title": "Complete Python project",
+        "description": "Finish the To-Do List application with all features",
+        "category": "Work",
+        "priority": "High",
+        "completed": false,
+        "created_date": "2026-05-24 09:00:00",
+        "completed_date": null
+    },
+    {
+        "id": 2,
+        "title": "Buy groceries",
+        "description": "Milk, eggs, bread, butter, cheese",
+        "category": "Shopping",
+        "priority": "Medium",
+        "completed": false,
+        "created_date": "2026-05-24 10:30:00",
+        "completed_date": null
+    },
+    {
+        "id": 3,
+        "title": "Morning jog",
+        "description": "30 minutes running at the park",
+        "category": "Health",
+        "priority": "Medium",
+        "completed": true,
+        "created_date": "2026-05-24 06:00:00",
+        "completed_date": "2026-05-24 07:00:00"
+    },
+    {
+        "id": 4,
+        "title": "Team meeting",
+        "description": "Q1 performance review with the team",
+        "category": "Work",
+        "priority": "High",
+        "completed": true,
+        "created_date": "2026-05-23 14:00:00",
+        "completed_date": "2026-05-23 15:30:00"
+    },
+    {
+        "id": 5,
+        "title": "Read documentation",
+        "description": "Read Python advanced topics",
+        "category": "Personal",
+        "priority": "Low",
+        "completed": false,
+        "created_date": "2026-05-24 11:00:00",
+        "completed_date": null
+    }
+]
